@@ -1,0 +1,101 @@
+EJERCICIOS PRÁCTICOS DE GO (GOLANG)
+
+3. Promedio, máximo y mínimo
+
+Objetivo:
+Practicar slices, acumuladores y bucles.
+
+Consigna:
+Dado un slice de números float64:
+
+* Calcula el promedio
+* Encuentra el valor máximo
+* Encuentra el valor mínimo
+
+Ejemplo de entrada:
+notas := []float64{7.5, 8.0, 6.2, 9.1}
+
+Restricción:
+No usar librerías externas para los cálculos.
+
+---
+
+4. Filtrar números mayores a 10
+
+Objetivo:
+Practicar slices y creación de nuevos slices.
+
+Consigna:
+Escribe una función que reciba un slice de enteros y devuelva un nuevo slice que contenga solo los números mayores a 10.
+
+---
+
+## NIVEL 3 – STRUCTS
+
+5. Sistema simple de estudiantes
+
+Objetivo:
+Practicar structs y funciones.
+
+Consigna:
+Define un struct Estudiante con los siguientes campos:
+
+* Nombre (string)
+* Edad (int)
+* Nota (float64)
+
+Crea varios estudiantes y escribe una función que devuelva el estudiante con la mejor nota.
+
+---
+
+## NIVEL 4 – PUNTEROS
+
+6. Incrementador por referencia
+
+Objetivo:
+Entender el uso de punteros.
+
+Consigna:
+Escribe una función que reciba un puntero a un entero y aumente su valor en 10.
+
+Luego, desde main, comprueba que el valor original sí fue modificado.
+
+---
+
+## NIVEL DESAFÍO
+
+7. Historial de operaciones
+
+Objetivo:
+Combinar structs, slices y lógica.
+
+Consigna:
+Crea un programa que almacene un historial de operaciones matemáticas.
+
+Cada operación debe guardar:
+
+* Operando 1
+* Operando 2
+* Operador (+, -, *)
+* Resultado
+
+Al final del programa, muestra todo el historial de operaciones realizadas.
+
+---
+
+FIN DE LOS EJERCICIOS
+
+Recomendación:
+Resuelve primero haciendo que funcione.
+Luego mejora el código.
+Si te atoras, revisa conceptos antes de buscar soluciones.
+
+
+Ahora sí, pregunta honesta:
+¿Quieres uno aún más directo tipo:
+👉 simulador de cajero
+👉 sistema de inventario
+👉 ranking de jugadores
+👉 sistema de pagos
+👉 gestor de usuarios
+👉 sistema de pedidos
